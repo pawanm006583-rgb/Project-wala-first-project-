@@ -1,5 +1,5 @@
 import { handleDelete, handleEdit } from "../helper";
-import { Button } from "@/components/ui/Button"
+import { Button } from "@/components/ui/button"
 import { TodoContext } from "../context/TodoContext";
 import { useContext } from "react";
 
